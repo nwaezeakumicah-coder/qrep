@@ -52,7 +52,7 @@ const quizData = [
 {q:"42. Follicle stimulating hormone (FSH) stimulates:", o:["Growth","Spermatogenesis & oogenesis","Digestion","Respiration"], a:1},
 {q:"43. Seminal fluid is produced by the:", o:["Prostate gland","Thyroid","Pancreas","Liver"], a:0},
 {q:"44. Which part of the neuron receives impulses?", o:["Axon","Dendrites","Myelin sheath","Cell body"], a:1},
-{q:"45. The blind spot in the eye lacks:", o:["Retina","Fovea","Rods & cones","Optic nerve"], a:2},
+{q:"45. The blind spot in the eye lacks:", o:["Optic disc","Fovea","Rods & cones","Retina"], a:0},
 {q:"46. Control of body temperature is by the:", o:["Pituitary","Hypothalamus","Heart","Kidney"], a:1},
 {q:"47. Which structure in kidney reabsorbs water?", o:["Glomerulus","Loop of Henle","Ureter","Renal artery"], a:1},
 {q:"48. Which gas binds to haemoglobin more strongly than oxygen?", o:["CO₂","Nitrogen","Carbon monoxide","Hydrogen"], a:2},
