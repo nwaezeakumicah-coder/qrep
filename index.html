@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDY GROUP WEEKLY CHALLENGE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+STUDY GROUP WEEKLY CHALLENGE ON BIOLOGY<br>
+PROGRAMMED BY DEV._SIRMIC
+</header>
+
+<div class="container">
+
+    <!-- LOGIN SECTION -->
+    <div id="login">
+        <h3>Enter Your Real Name</h3>
+        <input type="text" id="studentName" placeholder="Full Name">
+        <button onclick="startQuiz()">START QUIZ</button>
+    </div>
+
+    <!-- QUIZ SECTION -->
+    <div id="quizSection" style="display:none;">
+        <div id="quiz"></div>
+
+        <div class="buttons">
+            <button id="nextBtn">NEXT</button>
+            <button id="submitBtn">SUBMIT</button>
+        </div>
+
+        <div class="score" id="score"></div>
+
+        <h3>Leaderboard</h3>
+        <ol id="leaderboard"></ol>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
